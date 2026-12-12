@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This project has been discontinued. The code has not been updated for a long time and might be lacking both functional and security updates. Use at your own risk.
+
 # [ModMail](https://modmail.phodit.xyz/)
 
 ModMail is a Discord bot which main purpose is to provide user-to-moderator private communication.
